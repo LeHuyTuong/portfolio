@@ -5,16 +5,17 @@ export const personalInfo = {
   name: "Le Huy Tuong",
   title: "Junior Backend Developer",
   tagline: "Java & Spring Boot | Hands-On with Real Systems",
-  subtitle: "Junior Backend Developer with ~1 year of hands-on experience delivering production features in fintech and enterprise systems. Focused on writing clean, reliable backend code with a deep interest in system design.",
+  subtitle: "Junior Backend Developer with 2+ years of hands-on experience delivering production features in fintech and enterprise systems. Focused on writing clean, reliable backend code with a deep interest in system design.",
   email: "lehuytuong.work@gmail.com",
   phone: "0372728768",
   location: "Ho Chi Minh",
-  bio: `Junior Backend Developer with ~1 year of hands-on experience building production features using Java 17 and Spring Boot 3. Contributed to real systems handling wallet flows, payment integrations, and distributed task processing. Strong interest in system design and writing reliable, maintainable backend code.`,
+  bio: `Junior Backend Developer with 2+ years of hands-on experience building production features using Java 17 and Spring Boot 3. Contributed to real systems handling wallet flows, payment integrations, and distributed task processing. Strong interest in system design and writing reliable, maintainable backend code.`,
   resumeUrl: "/resume",
   lastUpdated: "2026-04-20",
   social: {
     github: "https://github.com/LeHuyTuong",
     linkedin: "https://linkedin.com/in/lehuytuong",
+    facebook: "https://www.facebook.com/huytuongcoder/",
     email: "lehuytuong.work@gmail.com"
   }
 };
@@ -129,10 +130,10 @@ export const skills = {
 
 export const stats = {
   javaProjects: "20+",
-  companies: "1+",
+  companies: "2+",
   labels: {
     java: "Technical Projects",
-    companies: "Year Experience"
+    companies: "Years Experience"
   }
 };
 
@@ -308,7 +309,7 @@ export const projects = [
     ],
     technologies: ["Next.js", "React", "Tailwind CSS", "Vercel"],
     github: null,
-    demo: "https://wisetechlap.vercel.app/",
+    demo: "https://www.wisetech.workers.dev/",
     productPage: { url: "https://unikorn.vn/p/wisetech", label: "Unikorn" },
     image: "/projects/wisetech.jpg",
     imageAlt: "WiseTech landing page — a quiz that returns the top 3 matching laptops with match scores",
@@ -441,7 +442,7 @@ export const navLinks = [
 export const experiences = [
   {
     id: 1,
-    date: "Apr 2026 - Oct 2026",
+    date: "Apr 2026 - Present",
     title: "Java Backend Developer — Viettel Digital",
     company: "Viettel Digital",
     companyUrl: "https://tuyendung.viettel.vn/",

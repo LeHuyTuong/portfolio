@@ -1,0 +1,11 @@
+# Không đẩy lên Vercel: build lại trên server
+tmp/
+audit/
+career-ops/
+.github/
+dist/
+node_modules/
+.env*
+*.local
+*.log
+README.md

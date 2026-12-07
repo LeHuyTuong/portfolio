@@ -1,0 +1,200 @@
+{
+  "url": "http://localhost:5173/portfolio/freelance",
+  "title": "Thiết Kế Website & Motion Landing Page 1,5 – 5 Triệu | Lê Huy Tường",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "elementsSampled": 500,
+  "truncated": false,
+  "unreadableSheets": [
+    "https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+  ],
+  "ruleCounts": {
+    "control-text-wrap": 4,
+    "card-badge-drift": 2
+  },
+  "summary": {
+    "error": 0,
+    "warn": 6,
+    "reported": 6
+  },
+  "findings": [
+    {
+      "rule": "control-text-wrap",
+      "severity": "warn",
+      "detail": "label wraps onto 7 lines",
+      "selector": "div.f-container > div.f-projects > button.f-project.f-project-btn",
+      "text": "video-demo · lms-dashboard▶ VIDEO · Hệ thống LMS & Quản trị▶"
+    },
+    {
+      "rule": "control-text-wrap",
+      "severity": "warn",
+      "detail": "label wraps onto 7 lines",
+      "selector": "div.f-container > div.f-projects > button.f-project.f-project-btn",
+      "text": "video-demo · noi-that-cms▶ VIDEO · Nội thất · CMS▶ Xem video"
+    },
+    {
+      "rule": "control-text-wrap",
+      "severity": "warn",
+      "detail": "label wraps onto 7 lines",
+      "selector": "div.f-container > div.f-projects > button.f-project.f-project-btn",
+      "text": "video-demo · du-lich-cao-cap▶ VIDEO · Du lịch · Portal & CMS"
+    },
+    {
+      "rule": "control-text-wrap",
+      "severity": "warn",
+      "detail": "label wraps onto 7 lines",
+      "selector": "div.f-container > div.f-projects > button.f-project.f-project-btn",
+      "text": "video-demo · bds-ho-tram▶ VIDEO · BĐS Biển · Motion GSAP▶ Xe"
+    },
+    {
+      "rule": "card-badge-drift",
+      "severity": "warn",
+      "detail": "the badge of one card sits 339px from the right and 29px from the top (\"Nền tảng kéo thả phổ thông\"), in its neighbour 399px and 29px (\"Code tay trọn gói\"); keep the header row from wrapping so the badge keeps its corner and the title wraps",
+      "selector": "section#f-so-sanh.f-section > div.f-container > div.f-compare-grid.js-reveal-group",
+      "text": "Nền tảng kéo thả phổ thôngThuê theo tháng, nặng scriptPhí th"
+    },
+    {
+      "rule": "card-badge-drift",
+      "severity": "warn",
+      "detail": "the badge of one card sits 181px from the right and 29px from the top (\"Cho doanh nghiệp SME\"), in its neighbour 260px and 29px (\"Tiết kiệm\"); keep the header row from wrapping so the badge keeps its corner and the title wraps",
+      "selector": "section#f-gia.f-section > div.f-container > div.f-plans.js-reveal-group",
+      "text": "Tiết kiệm2 – 3 ngàyLanding Page Nhanh1.500.000đChủ shop, spa"
+    }
+  ],
+  "overlay": {
+    "skipped": "Video modal opens on click"
+  },
+  "states": {
+    "clicked": [],
+    "tabs": [
+      {
+        "label": "Đang chạy live (5)",
+        "measured": true
+      },
+      {
+        "label": "Video demo (4)",
+        "measured": true
+      },
+      {
+        "label": "Shop / Bán hàng",
+        "measured": true
+      },
+      {
+        "label": "BĐS, Nội thất & Du lịch",
+        "measured": true
+      },
+      {
+        "label": "Có CMS / Hệ thống",
+        "measured": true
+      }
+    ],
+    "unmeasured": []
+  },
+  "rulesKnown": [
+    "uncaught-exception",
+    "request-failed",
+    "response-error",
+    "console-error",
+    "overflow-x",
+    "overflow-x-element",
+    "sticky-see-through",
+    "sticky-covered",
+    "text-clipped",
+    "text-truncated-away",
+    "svg-text-clipped",
+    "svg-text-scale",
+    "svg-text-truncated",
+    "svg-chart-no-values",
+    "svg-chart-no-axis",
+    "native-multiselect",
+    "heading-truncated",
+    "unit-split",
+    "control-text-overflow",
+    "control-text-wrap",
+    "field-text-clipped",
+    "table-cell-wrap",
+    "table-not-sortable",
+    "table-scroll-mobile",
+    "table-scroll-desktop",
+    "table-sort-partial",
+    "sort-hidden-mobile",
+    "error-not-announced",
+    "contrast",
+    "tap-target",
+    "label-missing",
+    "css-var-undefined",
+    "control-box-invisible",
+    "icon-control-nameless",
+    "icon-contrast",
+    "placeholder-as-label",
+    "state-label-is-action",
+    "action-label-is-state",
+    "id-typed-by-hand",
+    "date-input-locale",
+    "capitalize-vi",
+    "encoding-broken",
+    "rtl-physical-sides",
+    "img-alt-missing",
+    "img-broken",
+    "heading-h1",
+    "heading-skip",
+    "duplicate-id",
+    "lang-missing",
+    "title-missing",
+    "overlay-covered",
+    "overlay-open-failed",
+    "overlay-not-found",
+    "table-column-gap",
+    "layout-overstretched",
+    "fill-width",
+    "table-underfill",
+    "cell-content-overflow",
+    "row-orphan",
+    "badge-text-wrap",
+    "heading-orphan",
+    "card-footer-drift",
+    "card-badge-drift",
+    "label-wrap-mismatch",
+    "surface-flat",
+    "table-column-starved",
+    "layout-fixed-width",
+    "dialog-initial-focus",
+    "dialog-focus-escape",
+    "dialog-focus-not-returned",
+    "dialog-focus-on-close",
+    "dialog-esc-ignored",
+    "form-invalid-unmarked",
+    "form-error-focus",
+    "form-submit-not-found",
+    "overlay-trigger-blocked",
+    "focus-style-missing",
+    "focus-visible-missing",
+    "focus-not-obscured",
+    "aria-hidden-focus",
+    "scroll-strip-no-fade",
+    "stress-break",
+    "i18n-break",
+    "state-not-measured",
+    "click-not-found",
+    "sweep-break",
+    "hover-faint",
+    "control-height-mismatch",
+    "form-in-modal",
+    "shell-missing",
+    "palette-drift",
+    "font-drift",
+    "background-drift",
+    "pointer-not-focusable",
+    "text-line-long",
+    "text-justified",
+    "line-height-vi",
+    "number-column-left",
+    "primary-action-multiple",
+    "link-indistinct",
+    "fixed-bar-covers-end",
+    "pagination-current-missing",
+    "overlay-scroll-leak"
+  ]
+}

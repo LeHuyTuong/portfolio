@@ -1,0 +1,600 @@
+{
+  "minSize": 14,
+  "results": [
+    {
+      "url": "http://localhost:4962/gioi-thieu",
+      "viewport": "1440x900",
+      "shot": "gioi-thieu-1440x900.png",
+      "viTexts": 64,
+      "findings": [
+        {
+          "code": "VT10",
+          "level": "error",
+          "name": "strong",
+          "text": "Thông tin chính thức từ Sora Garden",
+          "msg": "cột chữ quá hẹp: 4 dòng, khoảng 9 ký tự mỗi dòng ở bề rộng 85px; cho khối rộng ra hoặc đưa xuống hàng riêng",
+          "box": {
+            "x": 1019,
+            "y": 1665,
+            "w": 85,
+            "h": 90
+          }
+        },
+        {
+          "code": "VT9",
+          "level": "error",
+          "name": "strong",
+          "text": "“Sora Garden không chỉ là nơi để trở về, mà còn là không gian nơi ngườ",
+          "msg": "\"“Sora\", \"Garden\", \"không\", \"chỉ\", \"là\", \"nơi\" và 1 chữ nữa chìm vào nền: 100% nét chữ dưới tương phản 4.5, giữa là 3.3",
+          "box": {
+            "x": 230.390625,
+            "y": 420.796875,
+            "w": 265.578125,
+            "h": 20
+          },
+          "evidence": "gioi-thieu-1440x900-ink1.png"
+        },
+        {
+          "code": "VT9",
+          "level": "error",
+          "name": "h2.font-display.display-text-2",
+          "text": "Hành trình gieo hạt – Vườn nở rộn dài",
+          "msg": "\"Hành\", \"Vườn\", \"rộn\", \"dài\" chìm vào nền: 84% nét chữ dưới tương phản 3, giữa là 1.8",
+          "box": {
+            "x": 7.34375,
+            "y": 1080,
+            "w": 378.5625,
+            "h": 126.171875
+          },
+          "evidence": "gioi-thieu-1440x900-ink2.png"
+        },
+        {
+          "code": "VT9",
+          "level": "error",
+          "name": "p",
+          "text": "Sora Garden cam kết mang đến không gian sống xanh, an toàn và minh bạc",
+          "msg": "\"Garden\", \"cam\", \"kết\", \"mang\", \"không\", \"gian\" và 24 chữ nữa chìm vào nền: 100% nét chữ dưới tương phản 4.5, giữa là 1.6",
+          "box": {
+            "x": 49.296875,
+            "y": 1207.34375,
+            "w": 347.765625,
+            "h": 113.9375
+          },
+          "evidence": "gioi-thieu-1440x900-ink3.png"
+        },
+        {
+          "code": "VT8",
+          "level": "error",
+          "name": "strong",
+          "text": "Cộng đồng năng động",
+          "msg": "\"năng\", \"động\", \"đồng\" bị `img.lazy.entered` che",
+          "box": {
+            "x": 962.8593139648438,
+            "y": 1890.796875,
+            "w": 42.015625,
+            "h": 66.96875
+          },
+          "evidence": "gioi-thieu-1440x900-ink4.png"
+        },
+        {
+          "code": "VT11",
+          "level": "warn",
+          "name": "màn",
+          "text": "cuộn từ 6300px tới 6544px",
+          "box": {
+            "x": 0,
+            "y": 6300,
+            "w": 1440,
+            "h": 1144
+          },
+          "evidence": "gioi-thieu-1440x900-empty1.png",
+          "msg": "tới 65% màn không có chữ, ảnh hay khối nào, cả khi đo lại sau 1,5 giây và lệch 1/5 màn; khôi phục bố cục gốc (section cao 1 màn, sticky, cỡ ảnh) hoặc phóng ảnh có sẵn, không thêm chữ hay ảnh bịa"
+        }
+      ],
+      "motion": [
+        {
+          "text": "Thiết",
+          "by": "time"
+        },
+        {
+          "text": "kế",
+          "by": "time"
+        },
+        {
+          "text": "tinh",
+          "by": "time"
+        },
+        {
+          "text": "gọn",
+          "by": "time"
+        },
+        {
+          "text": "BEST",
+          "by": "time"
+        },
+        {
+          "text": "CONDO",
+          "by": "time"
+        },
+        {
+          "text": "DEVELOPMENT",
+          "by": "time"
+        },
+        {
+          "text": "BEST",
+          "by": "time"
+        },
+        {
+          "text": "TOWNSHIP",
+          "by": "time"
+        },
+        {
+          "text": "DEVELOPMENT",
+          "by": "time"
+        },
+        {
+          "text": "SPECIAL",
+          "by": "time"
+        },
+        {
+          "text": "RECOGNITION",
+          "by": "time"
+        },
+        {
+          "text": "FOR",
+          "by": "time"
+        },
+        {
+          "text": "CSR",
+          "by": "time"
+        },
+        {
+          "text": "BEST",
+          "by": "time"
+        },
+        {
+          "text": "TOWNSHIP",
+          "by": "time"
+        },
+        {
+          "text": "DEVELOPMENT",
+          "by": "time"
+        }
+      ],
+      "waited": []
+    },
+    {
+      "url": "http://localhost:4962/gioi-thieu",
+      "viewport": "1280x800",
+      "shot": "gioi-thieu-1280x800.png",
+      "viTexts": 64,
+      "findings": [
+        {
+          "code": "VT10",
+          "level": "error",
+          "name": "strong",
+          "text": "Thông tin chính thức từ Sora Garden",
+          "msg": "cột chữ quá hẹp: 4 dòng, khoảng 9 ký tự mỗi dòng ở bề rộng 76px; cho khối rộng ra hoặc đưa xuống hàng riêng",
+          "box": {
+            "x": 920,
+            "y": 1480,
+            "w": 76,
+            "h": 81
+          }
+        },
+        {
+          "code": "VT9",
+          "level": "error",
+          "name": "strong",
+          "text": "“Sora Garden không chỉ là nơi để trở về, mà còn là không gian nơi ngườ",
+          "msg": "\"“Sora\", \"Garden\", \"không\", \"chỉ\", \"là\", \"nơi\" và 1 chữ nữa chìm vào nền: 100% nét chữ dưới tương phản 4.5, giữa là 3.3",
+          "box": {
+            "x": 204.796875,
+            "y": 374.15625,
+            "w": 236.0625,
+            "h": 18
+          },
+          "evidence": "gioi-thieu-1280x800-ink1.png"
+        },
+        {
+          "code": "VT9",
+          "level": "error",
+          "name": "h2.font-display.display-text-2",
+          "text": "Hành trình gieo hạt – Vườn nở rộn dài",
+          "msg": "\"Hành\", \"Vườn\", \"rộn\", \"dài\" chìm vào nền: 83% nét chữ dưới tương phản 3, giữa là 1.8",
+          "box": {
+            "x": 6.53125,
+            "y": 960,
+            "w": 336.5,
+            "h": 111.140625
+          },
+          "evidence": "gioi-thieu-1280x800-ink2.png"
+        },
+        {
+          "code": "VT9",
+          "level": "error",
+          "name": "p",
+          "text": "Sora Garden cam kết mang đến không gian sống xanh, an toàn và minh bạc",
+          "msg": "\"Garden\", \"cam\", \"kết\", \"mang\", \"không\", \"gian\" và 24 chữ nữa chìm vào nền: 100% nét chữ dưới tương phản 4.5, giữa là 1.7",
+          "box": {
+            "x": 43.796875,
+            "y": 1073.28125,
+            "w": 309.140625,
+            "h": 101.5
+          },
+          "evidence": "gioi-thieu-1280x800-ink3.png"
+        },
+        {
+          "code": "VT8",
+          "level": "error",
+          "name": "strong",
+          "text": "Cộng đồng năng động",
+          "msg": "\"năng\", \"động\", \"đồng\" bị `img.lazy.entered` che",
+          "box": {
+            "x": 855.8593139648438,
+            "y": 1680.78125,
+            "w": 37.34375,
+            "h": 59.75
+          },
+          "evidence": "gioi-thieu-1280x800-ink4.png"
+        },
+        {
+          "code": "VT9",
+          "level": "error",
+          "name": "p",
+          "text": "Kế thừa hơn 100 năm phát triển đô thị tại Nhật Bản từ Tập đoàn Sora De",
+          "msg": "\"minh,\" chìm vào nền: 46% nét chữ dưới tương phản 4.5, giữa là 8.9",
+          "box": {
+            "x": 704,
+            "y": 4100.78125,
+            "w": 37.671875,
+            "h": 18
+          },
+          "evidence": "gioi-thieu-1280x800-ink5.png"
+        },
+        {
+          "code": "VT9",
+          "level": "error",
+          "name": "p",
+          "text": "Hơn cả những công trình, Sora Development mang đến một mô hình đô thị ",
+          "msg": "\"Hơn\", \"thị\", \"City\" chìm vào nền: 82% nét chữ dưới tương phản 4.5, giữa là 2.1",
+          "box": {
+            "x": 704,
+            "y": 4119.984375,
+            "w": 29.390625,
+            "h": 56.40625
+          },
+          "evidence": "gioi-thieu-1280x800-ink6.png"
+        },
+        {
+          "code": "VT9",
+          "level": "error",
+          "name": "div.body-2.mt-2",
+          "text": "Phát triển đô thị",
+          "msg": "\"Phát\" chìm vào nền: 58% nét chữ dưới tương phản 4.5, giữa là 2.1",
+          "box": {
+            "x": 704,
+            "y": 4228.125,
+            "w": 32.953125,
+            "h": 18
+          },
+          "evidence": "gioi-thieu-1280x800-ink7.png"
+        },
+        {
+          "code": "VT11",
+          "level": "warn",
+          "name": "màn",
+          "text": "cuộn từ 5600px tới 5934px",
+          "box": {
+            "x": 0,
+            "y": 5600,
+            "w": 1280,
+            "h": 1134
+          },
+          "evidence": "gioi-thieu-1280x800-empty1.png",
+          "msg": "tới 64% màn không có chữ, ảnh hay khối nào, cả khi đo lại sau 1,5 giây và lệch 1/5 màn; khôi phục bố cục gốc (section cao 1 màn, sticky, cỡ ảnh) hoặc phóng ảnh có sẵn, không thêm chữ hay ảnh bịa"
+        }
+      ],
+      "motion": [
+        {
+          "text": "Thiết",
+          "by": "time"
+        },
+        {
+          "text": "kế",
+          "by": "time"
+        },
+        {
+          "text": "tinh",
+          "by": "time"
+        },
+        {
+          "text": "gọn",
+          "by": "time"
+        },
+        {
+          "text": "Vị",
+          "by": "time"
+        },
+        {
+          "text": "trí",
+          "by": "time"
+        },
+        {
+          "text": "chiến",
+          "by": "time"
+        },
+        {
+          "text": "lược",
+          "by": "time"
+        },
+        {
+          "text": "Tọa",
+          "by": "time"
+        },
+        {
+          "text": "lạc",
+          "by": "time"
+        },
+        {
+          "text": "tại",
+          "by": "time"
+        },
+        {
+          "text": "trung",
+          "by": "time"
+        },
+        {
+          "text": "tâm",
+          "by": "time"
+        },
+        {
+          "text": "TOD",
+          "by": "time"
+        },
+        {
+          "text": "của",
+          "by": "time"
+        },
+        {
+          "text": "phường",
+          "by": "time"
+        },
+        {
+          "text": "Hòa",
+          "by": "time"
+        },
+        {
+          "text": "Phú,",
+          "by": "time"
+        },
+        {
+          "text": "nơi",
+          "by": "time"
+        },
+        {
+          "text": "đang",
+          "by": "time"
+        },
+        {
+          "text": "chuyển",
+          "by": "time"
+        },
+        {
+          "text": "mình",
+          "by": "time"
+        },
+        {
+          "text": "mạnh",
+          "by": "time"
+        },
+        {
+          "text": "mẽ",
+          "by": "time"
+        },
+        {
+          "text": "thành",
+          "by": "time"
+        },
+        {
+          "text": "tâm",
+          "by": "time"
+        },
+        {
+          "text": "điểm",
+          "by": "time"
+        },
+        {
+          "text": "phát",
+          "by": "time"
+        },
+        {
+          "text": "triển",
+          "by": "time"
+        },
+        {
+          "text": "mới,",
+          "by": "time"
+        },
+        {
+          "text": "Sora",
+          "by": "time"
+        },
+        {
+          "text": "Garden",
+          "by": "time"
+        },
+        {
+          "text": "mang",
+          "by": "time"
+        },
+        {
+          "text": "đến",
+          "by": "time"
+        },
+        {
+          "text": "nền",
+          "by": "time"
+        },
+        {
+          "text": "tảng",
+          "by": "time"
+        },
+        {
+          "text": "vững",
+          "by": "time"
+        },
+        {
+          "text": "chắc",
+          "by": "time"
+        },
+        {
+          "text": "cho",
+          "by": "time"
+        },
+        {
+          "text": "trình",
+          "by": "time"
+        },
+        {
+          "text": "an",
+          "by": "time"
+        },
+        {
+          "text": "cư",
+          "by": "time"
+        },
+        {
+          "text": "TOD",
+          "by": "time"
+        }
+      ],
+      "waited": []
+    },
+    {
+      "url": "http://localhost:4962/gioi-thieu",
+      "viewport": "390x844",
+      "shot": "gioi-thieu-390x844.png",
+      "viTexts": 62,
+      "findings": [
+        {
+          "code": "VT9",
+          "level": "error",
+          "name": "p",
+          "text": "Được kiến tạo từ tâm huyết hướng đến một không gian sống giao hòa giữa",
+          "msg": "\"thấy\" chìm vào nền: 61% nét chữ dưới tương phản 4.5, giữa là 4.0",
+          "box": {
+            "x": 215.078125,
+            "y": 325.6875,
+            "w": 31.46875,
+            "h": 18
+          },
+          "evidence": "gioi-thieu-390x844-ink1.png"
+        },
+        {
+          "code": "VT9",
+          "level": "error",
+          "name": "td",
+          "text": "Thông tin căn hộ",
+          "msg": "\"hộ\" chìm vào nền: 61% nét chữ dưới tương phản 4.5, giữa là 4.4",
+          "box": {
+            "x": 36.078125,
+            "y": 2656.046875,
+            "w": 17.296875,
+            "h": 18
+          },
+          "evidence": "gioi-thieu-390x844-ink2.png"
+        },
+        {
+          "code": "VT9",
+          "level": "error",
+          "name": "span",
+          "text": "1BR + 1 WC: 38.8 – 47.2 m2",
+          "msg": "\"m2\" chìm vào nền: 71% nét chữ dưới tương phản 4.5, giữa là 4.5",
+          "box": {
+            "x": 143.46875,
+            "y": 2657.046875,
+            "w": 20.609375,
+            "h": 17
+          },
+          "evidence": "gioi-thieu-390x844-ink3.png"
+        },
+        {
+          "code": "VT9",
+          "level": "error",
+          "name": "span",
+          "text": "1BR + 1MR + 1 WC: 50.3 – 56.4 m2",
+          "msg": "\"1MR\", \"WC:\" chìm vào nền: 99% nét chữ dưới tương phản 4.5, giữa là 4.3",
+          "box": {
+            "x": 148.328125,
+            "y": 2678.046875,
+            "w": 75.125,
+            "h": 17
+          },
+          "evidence": "gioi-thieu-390x844-ink4.png"
+        },
+        {
+          "code": "VT9",
+          "level": "error",
+          "name": "p",
+          "text": "Lô H5 & H7, Phường Hòa Phú, Thành phố Thủ Dầu Một",
+          "msg": "\"phố\", \"Thủ\", \"Dầu\" chìm vào nền: 100% nét chữ dưới tương phản 4.5, giữa là 4.2",
+          "box": {
+            "x": 265.25,
+            "y": 6893.03125,
+            "w": 85.65625,
+            "h": 18
+          },
+          "evidence": "gioi-thieu-390x844-ink5.png"
+        },
+        {
+          "code": "VT11",
+          "level": "warn",
+          "name": "màn",
+          "text": "cuộn tới 844px",
+          "box": {
+            "x": 0,
+            "y": 844,
+            "w": 390,
+            "h": 844
+          },
+          "evidence": "gioi-thieu-390x844-empty1.png",
+          "msg": "71% màn không có chữ, ảnh hay khối nào, cả khi đo lại sau 1,5 giây và lệch 1/5 màn; khôi phục bố cục gốc (section cao 1 màn, sticky, cỡ ảnh) hoặc phóng ảnh có sẵn, không thêm chữ hay ảnh bịa"
+        },
+        {
+          "code": "VT11",
+          "level": "warn",
+          "name": "màn",
+          "text": "cuộn tới 5908px",
+          "box": {
+            "x": 0,
+            "y": 5908,
+            "w": 390,
+            "h": 844
+          },
+          "evidence": "gioi-thieu-390x844-empty2.png",
+          "msg": "69% màn không có chữ, ảnh hay khối nào, cả khi đo lại sau 1,5 giây và lệch 1/5 màn; khôi phục bố cục gốc (section cao 1 màn, sticky, cỡ ảnh) hoặc phóng ảnh có sẵn, không thêm chữ hay ảnh bịa"
+        }
+      ],
+      "motion": [
+        {
+          "text": "TOWNSHIP",
+          "by": "time"
+        },
+        {
+          "text": "TOWNSHIP",
+          "by": "scroll"
+        },
+        {
+          "text": "DEVELOPMENT",
+          "by": "scroll"
+        },
+        {
+          "text": "HIGH",
+          "by": "scroll"
+        }
+      ],
+      "waited": []
+    }
+  ]
+}

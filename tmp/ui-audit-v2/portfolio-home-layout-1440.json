@@ -1,0 +1,320 @@
+{
+  "url": "http://localhost:5173/portfolio/",
+  "title": "Lê Huy Tường | Backend Engineer — Fintech & Distributed Systems",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "elementsSampled": 866,
+  "truncated": false,
+  "unreadableSheets": [
+    "https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600;700;800&family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+  ],
+  "ruleCounts": {
+    "contrast": 29,
+    "control-box-invisible": 3,
+    "card-badge-drift": 4,
+    "surface-flat": 1,
+    "text-line-long": 2,
+    "heading-skip": 3
+  },
+  "summary": {
+    "error": 13,
+    "warn": 10,
+    "reported": 23
+  },
+  "findings": [
+    {
+      "rule": "contrast",
+      "severity": "error",
+      "detail": "2.77:1 against #fafbfc at 32px bold, WCAG AA needs 3:1",
+      "selector": "div.navbar-container > a.navbar-logo > span.logo-dot",
+      "text": ".",
+      "color": "#b8934e",
+      "background": "#fafbfc"
+    },
+    {
+      "rule": "contrast",
+      "severity": "error",
+      "detail": "2.87:1 against #ffffff at 24px bold, WCAG AA needs 3:1",
+      "selector": "div.hero-stats > div.stat-item > span.stat-number",
+      "text": "20+",
+      "color": "#b8934e",
+      "background": "#ffffff"
+    },
+    {
+      "rule": "contrast",
+      "severity": "error",
+      "detail": "2.87:1 against #ffffff at 24px bold, WCAG AA needs 3:1",
+      "selector": "div.hero-stats > div.stat-item > span.stat-number",
+      "text": "2+",
+      "color": "#b8934e",
+      "background": "#ffffff"
+    },
+    {
+      "rule": "contrast",
+      "severity": "error",
+      "detail": "2.65:1 against #f4f6f8 at 11.2px bold, WCAG AA needs 4.5:1",
+      "selector": "div.container > div.section-header > span.section-label",
+      "text": "Roadmap",
+      "color": "#b8934e",
+      "background": "#f4f6f8"
+    },
+    {
+      "rule": "contrast",
+      "severity": "error",
+      "detail": "2.65:1 against #f4f6f8 at 16px, WCAG AA needs 4.5:1",
+      "selector": "div.timeline-item.reveal > div.timeline-date > span",
+      "text": "Apr 2026 - Present",
+      "color": "#b8934e",
+      "background": "#f4f6f8"
+    },
+    {
+      "rule": "contrast",
+      "severity": "error",
+      "detail": "2.65:1 against #f4f6f8 at 16px, WCAG AA needs 4.5:1",
+      "selector": "div.timeline-item.reveal > div.timeline-date > span",
+      "text": "Dec 2025 - Apr 2026",
+      "color": "#b8934e",
+      "background": "#f4f6f8"
+    },
+    {
+      "rule": "contrast",
+      "severity": "error",
+      "detail": "2.65:1 against #f4f6f8 at 16px, WCAG AA needs 4.5:1",
+      "selector": "div.timeline-item.reveal > div.timeline-date > span",
+      "text": "Oct 2025 - Present",
+      "color": "#b8934e",
+      "background": "#f4f6f8"
+    },
+    {
+      "rule": "contrast",
+      "severity": "error",
+      "detail": "2.65:1 against #f4f6f8 at 11.2px bold, WCAG AA needs 4.5:1",
+      "selector": "div.container > div.section-header > span.section-label",
+      "text": "Expertise",
+      "color": "#b8934e",
+      "background": "#f4f6f8"
+    },
+    {
+      "rule": "contrast",
+      "severity": "error",
+      "detail": "2.77:1 against #fafbfc at 11.2px bold, WCAG AA needs 4.5:1",
+      "selector": "div.container > div.section-header > span.section-label",
+      "text": "Learning Path",
+      "color": "#b8934e",
+      "background": "#fafbfc"
+    },
+    {
+      "rule": "contrast",
+      "severity": "error",
+      "detail": "2.65:1 against #f4f6f8 at 11.2px bold, WCAG AA needs 4.5:1",
+      "selector": "div.container > div.section-header > span.section-label",
+      "text": "Portfolio",
+      "color": "#b8934e",
+      "background": "#f4f6f8"
+    },
+    {
+      "rule": "control-box-invisible",
+      "severity": "error",
+      "detail": "a 119x46px padded button has the page's own colour (#f4f6f8) and its only edge is a border at 1.14:1 against #f4f6f8, under the 3:1 WCAG 1.4.11 asks for a control's boundary: it reads as loose text, not as a button",
+      "selector": "div.container > div.project-filters > button.filter-btn",
+      "text": "🏦 Fintech"
+    },
+    {
+      "rule": "control-box-invisible",
+      "severity": "error",
+      "detail": "a 139x46px padded button has the page's own colour (#f4f6f8) and its only edge is a border at 1.14:1 against #f4f6f8, under the 3:1 WCAG 1.4.11 asks for a control's boundary: it reads as loose text, not as a button",
+      "selector": "div.container > div.project-filters > button.filter-btn",
+      "text": "⚡ Enterprise"
+    },
+    {
+      "rule": "control-box-invisible",
+      "severity": "error",
+      "detail": "a 122x46px padded button has the page's own colour (#f4f6f8) and its only edge is a border at 1.14:1 against #f4f6f8, under the 3:1 WCAG 1.4.11 asks for a control's boundary: it reads as loose text, not as a button",
+      "selector": "div.container > div.project-filters > button.filter-btn",
+      "text": "🎨 Product"
+    },
+    {
+      "rule": "card-badge-drift",
+      "severity": "warn",
+      "detail": "the badge of one card sits 383px from the right and 101px from the top (\"Spring Boot 3.x\"), in its neighbour 419px and 101px (\"Java 17/21\"); keep the header row from wrapping so the badge keeps its corner and the title wraps",
+      "selector": "section#skills.section.skills-section > div.container > div.skills-grid",
+      "text": "LanguagesJava 17/21PythonSQLJavaScript / TypeScriptBackend &"
+    },
+    {
+      "rule": "card-badge-drift",
+      "severity": "warn",
+      "detail": "the badge of one card sits 391px from the right and 101px from the top (\"Microservices\"), in its neighbour 408px and 101px (\"PostgreSQL\"); keep the header row from wrapping so the badge keeps its corner and the title wraps",
+      "selector": "section#skills.section.skills-section > div.container > div.skills-grid",
+      "text": "LanguagesJava 17/21PythonSQLJavaScript / TypeScriptBackend &"
+    },
+    {
+      "rule": "card-badge-drift",
+      "severity": "warn",
+      "detail": "the badge of one card sits 357px from the right and 101px from the top (\"Docker & Compose\"), in its neighbour 406px and 101px (\"Prometheus\"); keep the header row from wrapping so the badge keeps its corner and the title wraps",
+      "selector": "section#skills.section.skills-section > div.container > div.skills-grid",
+      "text": "LanguagesJava 17/21PythonSQLJavaScript / TypeScriptBackend &"
+    },
+    {
+      "rule": "card-badge-drift",
+      "severity": "warn",
+      "detail": "the badge of one card sits 270px from the right and 101px from the top (\"Reviewing & verifying AI outpu\"), in its neighbour 362px and 101px (\"FinTech & Banking\"); keep the header row from wrapping so the badge keeps its corner and the title wraps",
+      "selector": "section#skills.section.skills-section > div.container > div.skills-grid",
+      "text": "LanguagesJava 17/21PythonSQLJavaScript / TypeScriptBackend &"
+    },
+    {
+      "rule": "surface-flat",
+      "severity": "warn",
+      "detail": "the page is #fafbfc and its 39 card-like surface(s) are #ffffff: no visible step between them (a 1px border does not separate); tint the canvas, or give auth and landing pages a background layer such as a soft gradient or pattern"
+    },
+    {
+      "rule": "text-line-long",
+      "severity": "warn",
+      "detail": "a line of this paragraph holds 106 characters at 1440px; reading text tires the eye past ~75: cap the column at max-width: 55ch (Vietnamese text runs 81–86 characters a line at 65ch, 68–76 at 55ch) instead of letting it span the layout (WCAG 1.4.8: at most 80)",
+      "selector": "div.timeline-content > div.exp-card > p.exp-description",
+      "text": "Selected for Viettel's competitive digital talent program. B"
+    },
+    {
+      "rule": "text-line-long",
+      "severity": "warn",
+      "detail": "a line of this paragraph holds 163 characters at 1440px (5 paragraphs in this block); reading text tires the eye past ~75: cap the column at max-width: 55ch (Vietnamese text runs 81–86 characters a line at 65ch, 68–76 at 55ch) instead of letting it span the layout (WCAG 1.4.8: at most 80)",
+      "selector": "div.projects-grid > article.project-card.reveal > p.project-summary",
+      "text": "A museum you walk through as a visitor: four era rooms, 17 c"
+    },
+    {
+      "rule": "heading-skip",
+      "severity": "warn",
+      "detail": "h2 is followed by h4, skipping a level",
+      "selector": "div.professional-card.card > div.card-info > h4",
+      "text": "Reliability-First Mindset"
+    },
+    {
+      "rule": "heading-skip",
+      "severity": "warn",
+      "detail": "h2 is followed by h4, skipping a level",
+      "selector": "div.edu-left.reveal > div.edu-card > h4.edu-school",
+      "text": "FPT University"
+    },
+    {
+      "rule": "heading-skip",
+      "severity": "warn",
+      "detail": "h2 is followed by h4, skipping a level",
+      "selector": "div.arch-flow.reveal > div.arch-node > h4",
+      "text": "Client / Partner"
+    }
+  ],
+  "overlay": {
+    "skipped": "Main portfolio page layout gate"
+  },
+  "states": {
+    "clicked": [],
+    "tabs": [],
+    "unmeasured": []
+  },
+  "rulesKnown": [
+    "uncaught-exception",
+    "request-failed",
+    "response-error",
+    "console-error",
+    "overflow-x",
+    "overflow-x-element",
+    "sticky-see-through",
+    "sticky-covered",
+    "text-clipped",
+    "text-truncated-away",
+    "svg-text-clipped",
+    "svg-text-scale",
+    "svg-text-truncated",
+    "svg-chart-no-values",
+    "svg-chart-no-axis",
+    "native-multiselect",
+    "heading-truncated",
+    "unit-split",
+    "control-text-overflow",
+    "control-text-wrap",
+    "field-text-clipped",
+    "table-cell-wrap",
+    "table-not-sortable",
+    "table-scroll-mobile",
+    "table-scroll-desktop",
+    "table-sort-partial",
+    "sort-hidden-mobile",
+    "error-not-announced",
+    "contrast",
+    "tap-target",
+    "label-missing",
+    "css-var-undefined",
+    "control-box-invisible",
+    "icon-control-nameless",
+    "icon-contrast",
+    "placeholder-as-label",
+    "state-label-is-action",
+    "action-label-is-state",
+    "id-typed-by-hand",
+    "date-input-locale",
+    "capitalize-vi",
+    "encoding-broken",
+    "rtl-physical-sides",
+    "img-alt-missing",
+    "img-broken",
+    "heading-h1",
+    "heading-skip",
+    "duplicate-id",
+    "lang-missing",
+    "title-missing",
+    "overlay-covered",
+    "overlay-open-failed",
+    "overlay-not-found",
+    "table-column-gap",
+    "layout-overstretched",
+    "fill-width",
+    "table-underfill",
+    "cell-content-overflow",
+    "row-orphan",
+    "badge-text-wrap",
+    "heading-orphan",
+    "card-footer-drift",
+    "card-badge-drift",
+    "label-wrap-mismatch",
+    "surface-flat",
+    "table-column-starved",
+    "layout-fixed-width",
+    "dialog-initial-focus",
+    "dialog-focus-escape",
+    "dialog-focus-not-returned",
+    "dialog-focus-on-close",
+    "dialog-esc-ignored",
+    "form-invalid-unmarked",
+    "form-error-focus",
+    "form-submit-not-found",
+    "overlay-trigger-blocked",
+    "focus-style-missing",
+    "focus-visible-missing",
+    "focus-not-obscured",
+    "aria-hidden-focus",
+    "scroll-strip-no-fade",
+    "stress-break",
+    "i18n-break",
+    "state-not-measured",
+    "click-not-found",
+    "sweep-break",
+    "hover-faint",
+    "control-height-mismatch",
+    "form-in-modal",
+    "shell-missing",
+    "palette-drift",
+    "font-drift",
+    "background-drift",
+    "pointer-not-focusable",
+    "text-line-long",
+    "text-justified",
+    "line-height-vi",
+    "number-column-left",
+    "primary-action-multiple",
+    "link-indistinct",
+    "fixed-bar-covers-end",
+    "pagination-current-missing",
+    "overlay-scroll-leak"
+  ]
+}

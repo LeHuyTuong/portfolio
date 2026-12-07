@@ -1,0 +1,73 @@
+{
+  "url": "http://localhost:5173/portfolio/freelance",
+  "name": "portfolio-freelance",
+  "at": "2026-12-01T15:22:38.661Z",
+  "isBaseline": true,
+  "baseline": null,
+  "hard": [],
+  "waived": [],
+  "advisory": [
+    {
+      "rule": "control-text-wrap",
+      "severity": "warn",
+      "counts": {
+        "390": 4,
+        "1440": 4
+      }
+    },
+    {
+      "rule": "card-badge-drift",
+      "severity": "warn",
+      "counts": {
+        "1440": 2
+      }
+    }
+  ],
+  "audit": {
+    "390": "audit/portfolio-freelance-390.json",
+    "1440": "audit/portfolio-freelance-1440.json"
+  },
+  "shots": {
+    "390": [
+      "shots/portfolio-freelance-390-0.png",
+      "shots/portfolio-freelance-390-1.png",
+      "shots/portfolio-freelance-390-2.png",
+      "shots/portfolio-freelance-390-3.png",
+      "shots/portfolio-freelance-390-4.png",
+      "shots/portfolio-freelance-390-5.png",
+      "shots/portfolio-freelance-390-6.png",
+      "shots/portfolio-freelance-390-7.png"
+    ],
+    "1440": [
+      "shots/portfolio-freelance-1440-0.png",
+      "shots/portfolio-freelance-1440-1.png",
+      "shots/portfolio-freelance-1440-2.png",
+      "shots/portfolio-freelance-1440-3.png",
+      "shots/portfolio-freelance-1440-4.png",
+      "shots/portfolio-freelance-1440-5.png",
+      "shots/portfolio-freelance-1440-6.png",
+      "shots/portfolio-freelance-1440-7.png"
+    ]
+  },
+  "page": {
+    "390": {
+      "height": 13635,
+      "step": 844,
+      "scroller": null,
+      "skipped": [
+        5908,
+        12791
+      ]
+    },
+    "1440": {
+      "height": 7695,
+      "step": 900,
+      "scroller": null,
+      "skipped": [
+        6300,
+        6795
+      ]
+    }
+  },
+  "pairs": []
+}

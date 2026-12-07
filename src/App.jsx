@@ -11,6 +11,7 @@ import Architecture from './components/Architecture';
 import Contact from './components/Contact';
 import About from './components/About';
 import Footer from './components/Footer';
+import Freelance from './components/Freelance';
 import ErrorBoundary from './components/ErrorBoundary';
 
 const Resume = lazy(() => import('./components/Resume'));
@@ -47,6 +48,30 @@ function App() {
   return (
     <Routes>
       <Route path="/" element={<LandingPage />} />
+      <Route
+        path="/freelance"
+        element={
+          <ErrorBoundary>
+            <Freelance defaultLang="vi" />
+          </ErrorBoundary>
+        }
+      />
+      <Route
+        path="/en/freelance"
+        element={
+          <ErrorBoundary>
+            <Freelance defaultLang="en" />
+          </ErrorBoundary>
+        }
+      />
+      <Route
+        path="/freelance/en"
+        element={
+          <ErrorBoundary>
+            <Freelance defaultLang="en" />
+          </ErrorBoundary>
+        }
+      />
       <Route
         path="/resume"
         element={

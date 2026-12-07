@@ -2,9 +2,10 @@ import { personalInfo } from '../data/portfolioData';
 import { GitHub, LinkedIn } from './Icons';
 import './Footer.css';
 
-const Footer = () => {
+const Footer = ({ variant = 'default' }) => {
     const currentYear = new Date().getFullYear();
     const logoName = personalInfo.name.split(' ').pop();
+    const isFreelance = variant === 'freelance';
 
     return (
         <footer className="footer">
@@ -16,15 +17,28 @@ const Footer = () => {
                             <span className="logo-dot">.</span>
                         </span>
                         <p className="footer-tagline">
-                            Junior Backend Developer | Java & Spring Boot
+                            {isFreelance
+                                ? 'Website + CMS cho doanh nghiệp Việt'
+                                : 'Junior Backend Developer | Java & Spring Boot'}
                         </p>
                     </div>
 
                     <div className="footer-links">
-                        <a href="#home">Home</a>
-                        <a href="#about">About</a>
-                        <a href="#projects">Projects</a>
-                        <a href="#contact">Contact</a>
+                        {isFreelance ? (
+                            <>
+                                <a href="#f-home">Trang đầu</a>
+                                <a href="#f-du-an">Dự án</a>
+                                <a href="#f-gia">Bảng giá</a>
+                                <a href="#f-lien-he">Liên hệ</a>
+                            </>
+                        ) : (
+                            <>
+                                <a href="#home">Home</a>
+                                <a href="#about">About</a>
+                                <a href="#projects">Projects</a>
+                                <a href="#contact">Contact</a>
+                            </>
+                        )}
                     </div>
 
                     <div className="footer-social">
@@ -39,9 +53,11 @@ const Footer = () => {
 
                 <div className="footer-bottom">
                     <p>
-                        © {currentYear} {personalInfo.name}. Built with technical discipline ❤️
+                        {isFreelance
+                            ? `© ${currentYear} Lê Huy Tường · Thiết kế Website & Motion Landing Page cho doanh nghiệp Việt.`
+                            : `© ${currentYear} ${personalInfo.name}. Built with technical discipline ❤️`}
                     </p>
-                    {personalInfo.lastUpdated && (
+                    {!isFreelance && personalInfo.lastUpdated && (
                         <p className="last-updated">
                             Last Updated: {personalInfo.lastUpdated}
                         </p>

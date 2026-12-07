@@ -90,8 +90,8 @@ const Navbar = () => {
                             {link.label}
                         </a>
                     ))}
-                    <Link to="/resume" className="navbar-link resume-btn">
-                        Resume
+                    <Link to="/freelance" className="navbar-link resume-btn">
+                        Freelance
                     </Link>
                 </div>
 

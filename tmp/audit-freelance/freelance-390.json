@@ -1,0 +1,247 @@
+{
+  "url": "http://localhost:4174/portfolio/freelance",
+  "title": "Lê Huy Tường | Backend Engineer — Fintech & Distributed Systems",
+  "viewport": {
+    "width": 390,
+    "height": 844
+  },
+  "elementsSampled": 278,
+  "truncated": false,
+  "unreadableSheets": [
+    "https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Outfit:wght@400;500;600;700;800&display=swap"
+  ],
+  "ruleCounts": {
+    "contrast": 5,
+    "img-broken": 4
+  },
+  "summary": {
+    "error": 13,
+    "warn": 4,
+    "reported": 17
+  },
+  "findings": [
+    {
+      "rule": "response-error",
+      "severity": "error",
+      "detail": "404 http://localhost:4174/projects/web/midoripark-thenest.jpg"
+    },
+    {
+      "rule": "console-error",
+      "severity": "warn",
+      "detail": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    },
+    {
+      "rule": "response-error",
+      "severity": "error",
+      "detail": "404 http://localhost:4174/projects/web/luxspace-interior.jpg"
+    },
+    {
+      "rule": "console-error",
+      "severity": "warn",
+      "detail": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    },
+    {
+      "rule": "response-error",
+      "severity": "error",
+      "detail": "404 http://localhost:4174/projects/web/midoripark-thenest.jpg"
+    },
+    {
+      "rule": "console-error",
+      "severity": "warn",
+      "detail": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    },
+    {
+      "rule": "response-error",
+      "severity": "error",
+      "detail": "404 http://localhost:4174/projects/web/luxspace-interior.jpg"
+    },
+    {
+      "rule": "console-error",
+      "severity": "warn",
+      "detail": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    },
+    {
+      "rule": "contrast",
+      "severity": "error",
+      "detail": "1.00:1 against #201d1a at 12.32px bold, WCAG AA needs 4.5:1",
+      "selector": "div.reveal.visible > div.f-actions > a.f-btn",
+      "text": "Nhắn Zalo — báo giá trong 24h",
+      "color": "#201d1a",
+      "background": "#201d1a"
+    },
+    {
+      "rule": "contrast",
+      "severity": "error",
+      "detail": "2.65:1 against #f4f6f8 at 28px bold, WCAG AA needs 3:1",
+      "selector": "div.footer-brand > span.footer-logo > span.logo-dot",
+      "text": ".",
+      "color": "#b8934e",
+      "background": "#f4f6f8"
+    },
+    {
+      "rule": "contrast",
+      "severity": "error",
+      "detail": "4.39:1 against #f4f6f8 at 12.6px, WCAG AA needs 4.5:1",
+      "selector": "div.footer-content > div.footer-brand > p.footer-tagline",
+      "text": "Website + CMS cho doanh nghiệp Việt",
+      "color": "#64748b",
+      "background": "#f4f6f8"
+    },
+    {
+      "rule": "contrast",
+      "severity": "error",
+      "detail": "4.39:1 against #f4f6f8 at 12.6px, WCAG AA needs 4.5:1",
+      "selector": "div.container > div.footer-bottom > p",
+      "text": "© 2026  Le Huy Tuong . Built with technical discipline ❤️",
+      "color": "#64748b",
+      "background": "#f4f6f8"
+    },
+    {
+      "rule": "contrast",
+      "severity": "error",
+      "detail": "4.39:1 against #f4f6f8 at 11.2px, WCAG AA needs 4.5:1",
+      "selector": "div.container > div.footer-bottom > p.last-updated",
+      "text": "Last Updated: 2026-04-20",
+      "color": "#64748b",
+      "background": "#f4f6f8"
+    },
+    {
+      "rule": "img-broken",
+      "severity": "error",
+      "detail": "failed to load",
+      "selector": "div.f-container.f-hero-grid > div.reveal.f-collage > img.f-collage-main",
+      "src": "/projects/web/midoripark-thenest.jpg"
+    },
+    {
+      "rule": "img-broken",
+      "severity": "error",
+      "detail": "failed to load",
+      "selector": "div.reveal.f-collage > div.f-collage-side > img",
+      "src": "/projects/web/luxspace-interior.jpg"
+    },
+    {
+      "rule": "img-broken",
+      "severity": "error",
+      "detail": "failed to load",
+      "selector": "a.reveal.f-project > div.f-frame > img",
+      "src": "/projects/web/midoripark-thenest.jpg"
+    },
+    {
+      "rule": "img-broken",
+      "severity": "error",
+      "detail": "failed to load",
+      "selector": "a.reveal.f-project > div.f-frame > img",
+      "src": "/projects/web/luxspace-interior.jpg"
+    }
+  ],
+  "states": {
+    "clicked": [],
+    "tabs": [],
+    "unmeasured": []
+  },
+  "rulesKnown": [
+    "uncaught-exception",
+    "request-failed",
+    "response-error",
+    "console-error",
+    "overflow-x",
+    "overflow-x-element",
+    "sticky-see-through",
+    "sticky-covered",
+    "text-clipped",
+    "text-truncated-away",
+    "svg-text-clipped",
+    "svg-text-scale",
+    "svg-text-truncated",
+    "svg-chart-no-values",
+    "svg-chart-no-axis",
+    "native-multiselect",
+    "heading-truncated",
+    "unit-split",
+    "control-text-overflow",
+    "control-text-wrap",
+    "field-text-clipped",
+    "table-cell-wrap",
+    "table-not-sortable",
+    "table-scroll-mobile",
+    "table-scroll-desktop",
+    "table-sort-partial",
+    "sort-hidden-mobile",
+    "error-not-announced",
+    "contrast",
+    "tap-target",
+    "label-missing",
+    "css-var-undefined",
+    "control-box-invisible",
+    "icon-control-nameless",
+    "icon-contrast",
+    "placeholder-as-label",
+    "state-label-is-action",
+    "action-label-is-state",
+    "id-typed-by-hand",
+    "date-input-locale",
+    "capitalize-vi",
+    "encoding-broken",
+    "rtl-physical-sides",
+    "img-alt-missing",
+    "img-broken",
+    "heading-h1",
+    "heading-skip",
+    "duplicate-id",
+    "lang-missing",
+    "title-missing",
+    "overlay-covered",
+    "overlay-open-failed",
+    "overlay-not-found",
+    "table-column-gap",
+    "layout-overstretched",
+    "fill-width",
+    "table-underfill",
+    "cell-content-overflow",
+    "row-orphan",
+    "badge-text-wrap",
+    "heading-orphan",
+    "card-footer-drift",
+    "card-badge-drift",
+    "label-wrap-mismatch",
+    "surface-flat",
+    "table-column-starved",
+    "layout-fixed-width",
+    "dialog-initial-focus",
+    "dialog-focus-escape",
+    "dialog-focus-not-returned",
+    "dialog-focus-on-close",
+    "dialog-esc-ignored",
+    "form-invalid-unmarked",
+    "form-error-focus",
+    "form-submit-not-found",
+    "overlay-trigger-blocked",
+    "focus-style-missing",
+    "focus-visible-missing",
+    "focus-not-obscured",
+    "aria-hidden-focus",
+    "scroll-strip-no-fade",
+    "stress-break",
+    "i18n-break",
+    "state-not-measured",
+    "click-not-found",
+    "sweep-break",
+    "hover-faint",
+    "control-height-mismatch",
+    "form-in-modal",
+    "shell-missing",
+    "palette-drift",
+    "font-drift",
+    "background-drift",
+    "pointer-not-focusable",
+    "text-line-long",
+    "text-justified",
+    "line-height-vi",
+    "number-column-left",
+    "primary-action-multiple",
+    "link-indistinct",
+    "fixed-bar-covers-end",
+    "pagination-current-missing",
+    "overlay-scroll-leak"
+  ]
+}

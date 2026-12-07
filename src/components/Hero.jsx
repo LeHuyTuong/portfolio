@@ -37,8 +37,8 @@ const Hero = () => {
                             <span>View Projects</span>
                             <ArrowRight />
                         </a>
-                        <Link to="/resume" className="btn btn-secondary">
-                            <span>View Resume</span>
+                        <Link to="/freelance" className="btn btn-secondary">
+                            <span>Freelance Services</span>
                         </Link>
                     </div>
 

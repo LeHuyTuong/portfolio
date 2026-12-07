@@ -25,9 +25,9 @@ export default class ErrorBoundary extends Component {
           color: 'var(--text-primary, #0f172a)',
           background: 'var(--bg-primary, #f8fafc)',
         }}>
-          <h2 style={{ fontSize: '1.5rem', marginBottom: '0.5rem' }}>Something went wrong</h2>
+          <h2 style={{ fontSize: '1.5rem', marginBottom: '0.5rem' }}>Không tải được nội dung trang này</h2>
           <p style={{ color: 'var(--text-secondary, #64748b)', marginBottom: '1.5rem' }}>
-            Please try refreshing the page.
+            Phiên bản đang mở có thể đã cũ. Hãy tải lại trang; nếu vẫn lỗi, quay về trang chính.
           </p>
           <button
             onClick={() => window.location.reload()}
@@ -41,7 +41,7 @@ export default class ErrorBoundary extends Component {
               fontWeight: 600,
             }}
           >
-            Refresh Page
+            Tải lại trang
           </button>
         </div>
       );

@@ -1,7 +1,31 @@
 {
   "rewrites": [
     {
-      "source": "/(.*)",
+      "source": "/freelance",
+      "destination": "/freelance.html"
+    },
+    {
+      "source": "/freelance/",
+      "destination": "/freelance.html"
+    },
+    {
+      "source": "/en/freelance",
+      "destination": "/freelance-en.html"
+    },
+    {
+      "source": "/en/freelance/",
+      "destination": "/freelance-en.html"
+    },
+    {
+      "source": "/freelance/en",
+      "destination": "/freelance-en.html"
+    },
+    {
+      "source": "/freelance/en/",
+      "destination": "/freelance-en.html"
+    },
+    {
+      "source": "/((?!api/).*)",
       "destination": "/index.html"
     }
   ]
